@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.test-tmp/
+.hf-cache/
+data/
+input/
+logs/
+reports/
+*.egg-info/
